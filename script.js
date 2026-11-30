@@ -43,7 +43,7 @@ const referencesData = {
         "author": "ICIJ (International Consortium of Investigative Journalists).",
         "title": "Cyprus Confidential (2023); Inside the IRS (2024); Panama Papers (2016). Washington, D.C.: ICIJ. Disponível em: relatórios e investigações oficiais.",
         "link": "https://www.icij.org/investigations/",
-        "pdf": "web-only",
+        "pdf": "pdfs/ICIJ (2016-2024) - Panama Papers e Cyprus Confidential (Investigacoes Oficiais) - ref06.pdf",
         "resumo": "Série de megavazamentos e relatórios investigativos globais que expuseram a mecânica real dos escritórios de advocacia, bancos e paraísos fiscais, revelando a criação em massa de shell companies, holdings offshore e trusts utilizados por oligarcas e multinacionais para ocultar riqueza e sonegar tributos.",
         "autor_info": "Rede internacional independente que reúne mais de 280 jornalistas de investigação em mais de 100 países. Relevância crucial no trabalho por trazer a evidência fática e documental incontestável que desmantelou o mito de conformidade legal dos paraísos fiscais."
     },
@@ -131,7 +131,7 @@ const referencesData = {
         "author": "ORTIZ-OSPINA, Esteban; ROSER, Max.",
         "title": "Public Spending. Our World in Data, 2016 (com atualizações).",
         "link": "https://ourworldindata.org/public-spending",
-        "pdf": "web-only",
+        "pdf": "pdfs/ORTIZ-OSPINA & ROSER (2016) - Public Spending (Our World in Data) - ref17.pdf",
         "resumo": "Compilação de séries temporais históricas globais sobre os níveis de gastos públicos em educação, saúde e infraestrutura ao longo dos séculos XIX, XX e XXI, evidenciando a profunda correlação entre a capacidade de arrecadação fiscal e os índices de bem-estar social.",
         "autor_info": "Pesquisadores da Oxford Martin School na Universidade de Oxford e fundadores do Our World in Data. Fornece os benchmarks estatísticos para comparar a carência de investimentos básicos na periferia versus o Centro."
     },
@@ -155,7 +155,7 @@ const referencesData = {
         "author": "PIKETTY, Thomas.",
         "title": "Capital e Ideologia. Rio de Janeiro: Intrínseca, 2020.",
         "link": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2021-03/010081290.pdf",
-        "pdf": "web-only",
+        "pdf": "pdfs/PIKETTY (2020) - Capital and Ideology (Extracts) - ref20.pdf",
         "resumo": "Investiga a história dos regimes de desigualdade através dos séculos, demonstrando que a concentração de riqueza e as assimetrias tributárias não decorrem de leis econômicas naturais ou de mérito, mas de construções ideológicas e políticas criadas pelas elites dominantes para legitimar a extração de recursos.",
         "autor_info": "Professor da Paris School of Economics e da EHESS, autor do best-seller mundial 'O Capital no Século XXI'. Essencial no Capítulo 2 para demonstrar como o discurso da 'atratividade de investimentos' opera como ideologia de legitimação do imperialismo fiscal."
     },
@@ -163,7 +163,7 @@ const referencesData = {
         "author": "RAWLS, John.",
         "title": "Uma Teoria da Justiça. São Paulo: Martins Fontes, 1997.",
         "link": "https://edisciplinas.usp.br/pluginfile.php/4126932/mod_resource/content/1/John_Rawls_Uma_Teoria_da_Justica.pdf",
-        "pdf": "web-only",
+        "pdf": "pdfs/RAWLS (1997) - Uma Teoria da Justica - ref21.pdf",
         "resumo": "Clássico da filosofia política contemporânea que estabelece os princípios da justiça como equidade e o 'princípio da diferença', segundo o qual desigualdades econômicas e sociais só são eticamente toleráveis se resultarem no maior benefício possível para os membros menos favorecidos da sociedade.",
         "autor_info": "John Rawls (1921–2002) foi professor emérito de Filosofia em Harvard, considerado o maior filósofo político liberal do século XX. Sua inclusão ancora a crítica ética e moral ao sistema fiscal internacional, que faz o oposto de seus princípios ao onerar os mais pobres."
     },
