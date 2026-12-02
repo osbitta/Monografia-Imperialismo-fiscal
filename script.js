@@ -1523,7 +1523,7 @@ const mecanismosData = [
     "explicacao": "As estruturas fantasma (phantom structures), frequentemente tratadas como empresas de caixa de correio (letterbox companies), representam o grau máximo de artificialidade corporativa (Damgaard, Elkjaer e Johannesen, 2019). Em endereços compartilhados por centenas de sociedades sem funcionários, abrigam patentes e ativos financeiros apenas para desviar lucros. Seu exemplo clássico é o esquema Double Irish with a Dutch Sandwich: uma entidade fantasma na Holanda intermediava royalties da Europa e da América Latina para uma empresa na Irlanda controlada nas Bermudas, zerando o imposto na fonte dentro das brechas legais.",
     "arquitetura_num": 1,
     "arquitetura_titulo": "Eixo 1: A Engenharia da Opacidade",
-    "imagem": "imagens/esquema_mecanismos_rede_opacidade.png",
+    "imagem": "imagens/mecanismos/mecanismo_02_estruturas_fantasma.jpg",
     "keywords": [
       "phantom structures",
       "phantom structure",
@@ -1554,7 +1554,7 @@ const mecanismosData = [
     "explicacao": "Os Centros Financeiros Offshore (OFCs) — os paraísos fiscais — fornecem o suporte territorial do sistema elisivo, combinando alíquotas nulas, sigilo bancário rigoroso e ausência de registros públicos (Shaxson, 2012; Zucman, 2016; TJN, 2024). Organizam-se em centros de sigilo estrito (Ilhas Virgens Britânicas, Panamá) e centros de conduíte (Luxemburgo, Holanda, Suíça). Como resposta adaptativa ao Padrão de Comunicação Comum (CRS), a opacidade migrou para estruturas fiduciárias (trusts) em estados norte-americanos como Dakota do Sul, Nevada e Delaware, preservando o sigilo perpétuo no coração do sistema hegemônico (ICIJ, 2021).",
     "arquitetura_num": 1,
     "arquitetura_titulo": "Eixo 1: A Engenharia da Opacidade",
-    "imagem": "imagens/esquema_mecanismos_rede_opacidade.png",
+    "imagem": "imagens/mecanismos/mecanismo_03_centros_financeiros_offshore.jpg",
     "keywords": [
       "offshore financial centers",
       "centros financeiros offshore",
@@ -1597,7 +1597,7 @@ const mecanismosData = [
     "explicacao": "A transferência artificial de lucros (profit shifting) manipula os resultados contábeis dentro de um mesmo conglomerado para registrar prejuízos ou margens mínimas onde as alíquotas são ordinárias e inflar ganhos em paraísos fiscais (Zucman, 2016). Na prática, a subsidiária produtiva na periferia contrata serviços fictícios de consultoria, assessoria técnica ou direitos de marca de uma afiliada em centro de baixa tributação; o pagamento entra como despesa operacional dedutível no país de origem e ingressa praticamente isento no exterior, sem gerar atividade produtiva real.",
     "arquitetura_num": 2,
     "arquitetura_titulo": "Eixo 2: Manipulação de Preços e Lucros",
-    "imagem": "imagens/esquema_mecanismos_precos_transferencia.png",
+    "imagem": "imagens/mecanismos/mecanismo_04_transferencia_lucros.jpg",
     "keywords": [
       "profit shifting",
       "transferência de lucros",
@@ -1684,7 +1684,7 @@ const mecanismosData = [
     "explicacao": "Para repatriar lucros à matriz evitando a retenção na fonte sobre dividendos, as corporações adiam a distribuição ou convertem dividendos em contratos de despesas financeiras amparados por tratados de alíquota zero (UNCTAD, 2015). Como adaptação contemporânea (elisão verde), diante de novas taxas ambientais, filiais industriais passaram a comprar créditos de carbono e serviços ecológicos por valores inflacionados de afiliadas do mesmo grupo em paraísos fiscais, abatendo despesas ambientais dedutíveis e drenando lucros sob o manto da sustentabilidade.",
     "arquitetura_num": 2,
     "arquitetura_titulo": "Eixo 2: Manipulação de Preços e Lucros",
-    "imagem": "imagens/esquema_mecanismos_erosao_base.png",
+    "imagem": "imagens/mecanismos/mecanismo_07_erosao_repatriacao_elisao_verde.jpg",
     "keywords": [
       "repatriação de lucros",
       "erosão da base tributária",
@@ -1798,7 +1798,7 @@ const mecanismosData = [
     "explicacao": "A elisão fiscal digital explora a obsolescência do critério histórico de Estabelecimento Permanente, que exige presença física para autorizar a tributação local (Avi-Yonah, 2000). Plataformas como Netflix, Meta e Uber faturam bilhões com assinaturas, publicidade e taxas no mercado brasileiro vinculando contratos a subsidiárias na Irlanda ou na Holanda. Alegando que servidores e infraestrutura lógica ficam fora do país, extraem dados e receitas do consumo doméstico deixando o Estado anfitrião impedido de tributar a renda gerada localmente.",
     "arquitetura_num": 4,
     "arquitetura_titulo": "Eixo 4: Capital Intangível e Economia Digital",
-    "imagem": "imagens/esquema_mecanismos_economia_digital.png",
+    "imagem": "imagens/mecanismos/mecanismo_11_elisao_fiscal_digital.jpg",
     "keywords": [
       "elisão fiscal digital",
       "elisão digital",
@@ -1827,7 +1827,7 @@ const mecanismosData = [
     "explicacao": "Na arbitragem de ganhos de capital, o investidor estrangeiro não compra diretamente uma empresa ou concessão no país anfitrião, mas interpõe uma holding ou shell company em paraíso fiscal (UNCTAD, 2015; Damgaard, Elkjaer e Johannesen, 2019). Quando o negócio atinge valor bilionário, vende-se a holding no Caribe em vez da empresa local, zerando o imposto territorial sobre ganho de capital. O caso emblemático ocorreu em 2007, quando a Vodafone comprou a operação indiana da Hutchison via entidade nas Ilhas Cayman, travando disputa bilionária com o fisco indiano.",
     "arquitetura_num": 4,
     "arquitetura_titulo": "Eixo 4: Capital Intangível e Economia Digital",
-    "imagem": "imagens/esquema_mecanismos_economia_digital.png",
+    "imagem": "imagens/mecanismos/mecanismo_12_arbitragem_ganhos_capital.jpg",
     "keywords": [
       "arbitragem de ganhos de capital",
       "capital gains arbitrage",
@@ -1854,7 +1854,7 @@ const mecanismosData = [
     "explicacao": "Para neutralizar o imposto de saída (exit tax) cobrado na transferência internacional de ativos, multinacionais deslocam patentes e tecnologias para jurisdições offshore nos estágios iniciais de desenvolvimento, quando seu valor contábil ainda é mínimo (UNCTAD, 2015; Zucman, 2016). Quando o produto obtém sucesso comercial, todo o fluxo bilionário de royalties recai na filial isenta. O exemplo clássico é a Apple, que usou Acordos de Compartilhamento de Custos (Cost-Sharing Agreements) para transferir o núcleo de sua propriedade intelectual à Irlanda com tributação próxima a zero.",
     "arquitetura_num": 4,
     "arquitetura_titulo": "Eixo 4: Capital Intangível e Economia Digital",
-    "imagem": "imagens/esquema_mecanismos_economia_digital.png",
+    "imagem": "imagens/mecanismos/mecanismo_13_elisao_imposto_saida.jpg",
     "keywords": [
       "exit tax",
       "imposto de saída",
@@ -1882,7 +1882,7 @@ const mecanismosData = [
     "explicacao": "A rede global de Tratados de Dupla Tributação (TDTs) consolida o desequilíbrio do modelo da OCDE: privilegia a tributação no país de residência da matriz (centro) e retira competência do país de fonte onde o valor é gerado (periferia), negando a justiça alocativa (Okanga e Brooks, 2025; Shaxson, 2012). Na prática, para evitar a retenção padrão de 15% na fronteira (Withholding Tax - WHT) em remessas diretas ao centro, a multinacional roteia contratos via uma ponte jurídica com acordo vantajoso (como a Holanda), derrubando a retenção a níveis nominais ou nulos.",
     "arquitetura_num": 5,
     "arquitetura_titulo": "Eixo 5: O Abuso da Norma Internacional",
-    "imagem": "imagens/esquema_mecanismos_rede_opacidade.png",
+    "imagem": "imagens/mecanismos/mecanismo_14_abuso_tratados_dupla_tributacao.jpg",
     "keywords": [
       "tratados de dupla tributação",
       "acordos de dupla tributação",
@@ -1938,7 +1938,7 @@ const mecanismosData = [
     "explicacao": "O round-tripping (viagem de ida e volta do capital) expõe a simbiose entre elites econômicas periféricas e a rede offshore do centro (Damgaard, Elkjaer e Johannesen, 2019; UNCTAD, 2015). Recursos gerados no Brasil ou na China são remetidos a jurisdições como Ilhas Virgens Britânicas ou Hong Kong e retornam ao próprio país de origem travestidos de Investimento Estrangeiro Direto. Com esse artifício, o capital doméstico captura isenções fiscais criadas para estrangeiros, proteção jurídica privilegiada e sigilo sobre sua fortuna.",
     "arquitetura_num": 5,
     "arquitetura_titulo": "Eixo 5: O Abuso da Norma Internacional",
-    "imagem": "imagens/esquema_mecanismos_capital_fantasma.png",
+    "imagem": "imagens/mecanismos/mecanismo_16_conduite_round_tripping.jpg",
     "keywords": [
       "round-tripping",
       "round tripping",
@@ -1964,7 +1964,7 @@ const mecanismosData = [
     "explicacao": "O Phantom FDI (IED Fantasma) quantifica os fluxos de Investimento Estrangeiro Direto que cruzam fronteiras sem qualquer lastro produtivo real, servindo unicamente à otimização tributária. Estudos do FMI (Damgaard, Elkjaer e Johannesen, 2019) e da UNCTAD (2015) demonstram que cerca de 40% de todo o IED mundial é fantasma: economias diminutas como Luxemburgo e Ilhas Virgens Britânicas figuram entre os maiores 'investidores' do planeta sem construir fábricas nem gerar empregos, operando como dutos para profit shifting e debt shifting.",
     "arquitetura_num": 5,
     "arquitetura_titulo": "Eixo 5: O Abuso da Norma Internacional",
-    "imagem": "imagens/esquema_mecanismos_capital_fantasma.png",
+    "imagem": "imagens/mecanismos/mecanismo_17_ied_fantasma.jpg",
     "keywords": [
       "phantom fdi",
       "ied fantasma",
@@ -1992,7 +1992,7 @@ const mecanismosData = [
     "explicacao": "Nas inversões corporativas (corporate inversions), uma grande multinacional altera formalmente o domicílio fiscal de sua matriz de um país com tributação mais alta para um centro de baixa tributação, sem deslocar suas fábricas, executivos ou operações reais (Avi-Yonah, 2000). Para isso, executa uma fusão com uma empresa menor no destino fiscal. No caso clássico da Medtronic (2015), a companhia estadunidense adquiriu a Covidien na Irlanda e transferiu sua sede jurídica para o domicílio irlandês (alíquota de 12,5%), reduzindo drasticamente os tributos devidos ao Tesouro dos EUA.",
     "arquitetura_num": 5,
     "arquitetura_titulo": "Eixo 5: O Abuso da Norma Internacional",
-    "imagem": "imagens/esquema_mecanismos_rede_opacidade.png",
+    "imagem": "imagens/mecanismos/mecanismo_18_inversoes_corporativas.jpg",
     "keywords": [
       "inversões corporativas",
       "inversão corporativa",
@@ -2019,7 +2019,7 @@ const mecanismosData = [
     "explicacao": "A competição tributária predatória ('corrida para o fundo') ocorre quando Estados rebaixam sucessivamente suas alíquotas corporativas para disputar investimentos voláteis (Genschel e Schwarz, 2011), prática legitimada pelo ideário liberal (Edwards e De Rugy, 2002) e pelo discurso de 'competitividade' da OCDE (2011). A Irlanda sustentou alíquotas efetivas entre 0% e 2% para atrair sedes europeias de gigantes de tecnologia, drenando receitas de vizinhos, enquanto economias periféricas travam leilões fiscais destrutivos para atrair montadoras automotivas.",
     "arquitetura_num": 6,
     "arquitetura_titulo": "Eixo 6: A Guerra Fiscal e o Bloqueio Regulatório",
-    "imagem": "imagens/esquema_mecanismos_guerra_fiscal_bloqueio.png",
+    "imagem": "imagens/mecanismos/mecanismo_19_competicao_tributaria_predatoria.jpg",
     "keywords": [
       "competição tributária",
       "competição tributária predatória",
@@ -2045,7 +2045,7 @@ const mecanismosData = [
     "explicacao": "Consiste na fragmentação do sistema tributário mediante paraísos fiscais internos que criam privilégios sem desenvolvimento real (UNCTAD, 2015; TJN, 2024). Na periferia, Zonas Econômicas Especiais (ZEEs) funcionam como enclaves de montagem que consomem portos e energia financiados pelo Estado sem recolher tributos diretos proporcionais. No centro, regimes de Patent Box (como no Reino Unido e na Holanda) aplicam alíquotas reduzidas de 5% a 10% sobre lucros de patentes, atraindo o registro contábil de intangíveis mesmo quando a pesquisa e o consumo ocorreram em outros países.",
     "arquitetura_num": 6,
     "arquitetura_titulo": "Eixo 6: A Guerra Fiscal e o Bloqueio Regulatório",
-    "imagem": "imagens/esquema_mecanismos_guerra_fiscal_bloqueio.png",
+    "imagem": "imagens/mecanismos/mecanismo_20_regimes_fiscais_especiais.jpg",
     "keywords": [
       "regimes fiscais especiais",
       "zonas econômicas especiais",
@@ -2074,7 +2074,7 @@ const mecanismosData = [
     "explicacao": "Neste mecanismo, grandes corporações usam a promessa de gerar empregos para pressionar governos estaduais e municipais a conceder terrenos, obras de infraestrutura e isenções de tributos locais, cujo retorno raramente compensa a perda de arrecadação (Avi-Yonah, 2000). O caso da Foxconn em Wisconsin ilustra essa captura: o estado comprometeu mais de US$ 4 bilhões em subsídios para uma fábrica que nunca entregou as vagas prometidas. No Brasil, a guerra fiscal do ICMS reproduz essa lógica, drenando receitas presentes e futuras de estados mais pobres.",
     "arquitetura_num": 6,
     "arquitetura_titulo": "Eixo 6: A Guerra Fiscal e o Bloqueio Regulatório",
-    "imagem": "imagens/esquema_mecanismos_guerra_fiscal_bloqueio.png",
+    "imagem": "imagens/mecanismos/mecanismo_21_fabricas_de_emprego.jpg",
     "keywords": [
       "fábricas de emprego",
       "fábrica de emprego",
