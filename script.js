@@ -2134,7 +2134,7 @@ const mecanismosData = [
     "explicacao": "Como resposta adaptativa ao Pilar 2 da OCDE (imposto mínimo global de 15%), a arquitetura elisiva rapidamente se reconfigurou (OCDE, 2021; TJN, 2024). As corporações passaram a explorar brechas embutidas no próprio texto normativo: exclusões baseadas em ativos físicos e folha salarial (Substance-Based Carve-Outs — SBCO) e Créditos Fiscais Reembolsáveis Qualificados (QRTCs). Com isso, centros de trânsito cobram 15% no papel e devolvem a arrecadação às matrizes como subsídios públicos, convertendo a corrida para o fundo em uma corrida global por subsídios.",
     "arquitetura_num": 6,
     "arquitetura_titulo": "Eixo 6: A Guerra Fiscal e o Bloqueio Regulatório",
-    "imagem": "imagens/esquema_mecanismos_guerra_fiscal_bloqueio.png",
+    "imagem": "imagens/mecanismos/mutacao_3_6_1_arbitragem_pilar_2_ocde.jpg",
     "keywords": [
       "pilar 2",
       "pillar two",
@@ -2324,15 +2324,10 @@ function renderMecanismosBoxHtml(matchedMecanismos) {
         .replace(/>/g, '&gt;');
 
     let itemsHtml = matchedMecanismos.map(m => {
-        const isIndividualImg = Boolean(m.imagem && m.imagem.includes('imagens/mecanismos/'));
-        const imgCaption = isIndividualImg
-            ? (m.is_mutacao ? `Esquema Visual — Mutação ${m.numero}` : `Esquema Visual — Mecanismo ${m.numero}`)
-            : m.arquitetura_titulo;
-        const modalTitle = isIndividualImg
-            ? m.nome
-            : (m.is_mutacao
-                ? `${m.arquitetura_titulo} - Mutação ${m.numero}`
-                : `${m.arquitetura_titulo} - Mecanismo ${m.numero}`);
+        const imgCaption = m.is_mutacao
+            ? `Esquema Visual — Mutação ${m.numero}`
+            : `Esquema Visual — Mecanismo ${m.numero}`;
+        const modalTitle = m.nome;
         const safeSrc = escapeHtmlAttr(m.imagem);
         const safeTitle = escapeHtmlAttr(modalTitle);
         const safeAlt = escapeHtmlAttr(imgCaption);
