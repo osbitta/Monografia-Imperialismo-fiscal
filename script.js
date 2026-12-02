@@ -1,7 +1,7 @@
 const referencesData = {
     "ref-1": {
         "author": "AMIN, Samir.",
-        "title": "A Lei do Valor Mundializada. In: O Desenvolvimento Desigual: Ensaio sobre as formações sociais do capitalismo periférico. Rio de Janeiro: Forense-Universitária, 1976.",
+        "title": "O Desenvolvimento Desigual: Ensaio sobre as formações sociais do capitalismo periférico. Rio de Janeiro: Forense-Universitária, 1976.",
         "link": "https://www.sahistory.org.za/sites/default/files/archive-files3/unequal_development_by_samir_amin.pdf",
         "pdf": "pdfs/AMIN - Unequal Development (A Lei do Valor Mundializada) - ref01.pdf",
         "resumo": "Formula a teoria da lei do valor mundializada e da troca desigual, demonstrando como o centro capitalista extrai estruturalmente o sobre-trabalho e os excedentes econômicos da periferia através da assimetria nas relações de troca internacionais e da subordinação financeira.",
@@ -9,7 +9,7 @@ const referencesData = {
     },
     "ref-2": {
         "author": "AVI-YONAH, Reuven S.",
-        "title": "Globalization, Tax Competition, and the Fiscal Crisis of the Welfare State. Harvard Law Review, v. 113, n. 6, p. 1573-1676, 2000.",
+        "title": "Globalization, Tax Competition, and the Fiscal Crisis of the Welfare State. Harvard Law Review, Cambridge, MA, v. 113, n. 7, p. 1573-1676, maio 2000.",
         "link": "https://repository.law.umich.edu/facarticles/50/",
         "pdf": "pdfs/Globalization Tax Competition and the Fiscal Crisis of the Welf - ref02.pdf",
         "resumo": "Desenvolve a tese seminal da crise fiscal do Estado de Bem-Estar: a desregulamentação e a hiper-mobilidade do capital retiram a capacidade soberana do Estado de tributar lucros e patrimônio no topo, desencadeando a 'corrida para o fundo' e forçando a transferência da carga tributária para o trabalho e o consumo da base.",
@@ -17,7 +17,7 @@ const referencesData = {
     },
     "ref-3": {
         "author": "DOM, Roel; MILLER, Mark.",
-        "title": "Reforming Tax Systems in the Developing World: What Can We Learn from the Past? Overseas Development Institute (ODI), 2018.",
+        "title": "Reforming Tax Systems in the Developing World: What Can We Learn from the Past? London: Overseas Development Institute, 2018.",
         "link": "https://media.odi.org/documents/12280.pdf",
         "pdf": "pdfs/12280 - ref03.pdf",
         "resumo": "Revisão histórica crítica que documenta as sucessivas ondas de reformas fiscais impostas pelo Norte Global aos países em desenvolvimento, demonstrando que as tentativas de 'modernização' administrativa falharam sistematicamente em recuperar as receitas tributárias perdidas após a liberalização comercial.",
@@ -25,7 +25,7 @@ const referencesData = {
     },
     "ref-4": {
         "author": "EDWARDS, Chris; DE RUGY, Veronique.",
-        "title": "Economic Freedom of the World: 2002 Annual Report - Chapter 3: International Tax Competition. Vancouver: The Fraser Institute, 2002.",
+        "title": "International Tax Competition. In: Economic Freedom of the World: 2002 Annual Report. Vancouver: The Fraser Institute, 2002. cap. 3, p. 43-58.",
         "link": "https://www.fraserinstitute.org/sites/default/files/EconomicFreedomoftheWorld2002Ch3.pdf",
         "pdf": "pdfs/EconomicFreedomoftheWorld2002Ch3 - ref04.pdf",
         "resumo": "Apresenta a fundamentação teórica de viés liberal ortodoxo que defende a competição tributária internacional como uma virtude de mercado benéfica, argumentando que a ameaça de fuga de capitais impõe uma 'disciplina fiscal' necessária para conter gastos estatais e burocráticos.",
@@ -33,16 +33,16 @@ const referencesData = {
     },
     "ref-5": {
         "author": "HARVEY, David.",
-        "title": "O Novo Imperialismo. São Paulo: Edições Loyola, 2004.",
+        "title": "O Novo Imperialismo. São Paulo: Loyola, 2004.",
         "link": "https://gpect.wordpress.com/wp-content/uploads/2013/11/david-harvey-o-novo-imperialismo.pdf",
         "pdf": "pdfs/david-harvey-o-novo-imperialismo - ref05.pdf",
         "resumo": "Formula o conceito contemporâneo de 'acumulação por espoliação', demonstrando que o capitalismo hegemônico contemporâneo não opera apenas pela exploração do trabalho formal, mas pela precarização sistemática, desapropriação de bens públicos, financeirização predatória e pilhagem institucionalizada dos recursos da periferia.",
         "autor_info": "David Harvey é geógrafo e professor emérito na City University of New York (CUNY), sendo um dos pensadores marxistas vivos mais citados do mundo. É essencial na monografia para demonstrar que o Imperialismo Fiscal é a forma jurídica moderna da acumulação por espoliação."
     },
     "ref-6": {
-        "author": "ICIJ (International Consortium of Investigative Journalists).",
-        "title": "Cyprus Confidential (2023); Inside the IRS (2024); Panama Papers (2016). Washington, D.C.: ICIJ. Disponível em: relatórios e investigações oficiais.",
-        "link": "https://www.icij.org/investigations/",
+        "author": "INTERNATIONAL CONSORTIUM OF INVESTIGATIVE JOURNALISTS (ICIJ).",
+        "title": "The Panama Papers: Exposing the Rogue Offshore Finance Industry. Washington, D.C.: ICIJ, 2016. Disponível em: https://www.icij.org/investigations/panama-papers/. Acesso em: 29 nov. 2026.",
+        "link": "https://www.icij.org/investigations/panama-papers/",
         "pdf": "pdfs/ICIJ (2016-2024) - Panama Papers e Cyprus Confidential (Investigacoes Oficiais) - ref06.pdf",
         "resumo": "Série de megavazamentos e relatórios investigativos globais que expuseram a mecânica real dos escritórios de advocacia, bancos e paraísos fiscais, revelando a criação em massa de shell companies, holdings offshore e trusts utilizados por oligarcas e multinacionais para ocultar riqueza e sonegar tributos.",
         "autor_info": "Rede internacional independente que reúne mais de 280 jornalistas de investigação em mais de 100 países. Relevância crucial no trabalho por trazer a evidência fática e documental incontestável que desmantelou o mito de conformidade legal dos paraísos fiscais."
@@ -64,31 +64,31 @@ const referencesData = {
         "autor_info": "Economistas especializados em economia do desenvolvimento e finanças públicas na Universidade de Massachusetts Amherst (UMass Amherst). Obra indispensável para comprovar o ponto histórico inicial do colapso da soberania orçamentária no Sul Global."
     },
     "ref-9": {
-        "author": "LENIN, V. I.",
-        "title": "Imperialismo, Fase Superior do Capitalismo. (Edição referencial clássica).",
+        "author": "LENIN, Vladimir Ilyich.",
+        "title": "Imperialism, the Highest Stage of Capitalism: A Popular Outline. In: LENIN, Vladimir Ilyich. Lenin's Selected Works. Moscow: Progress Publishers, 1963. v. 1, p. 667-766.",
         "link": "https://www.marxists.org/archive/lenin/works/1916/imp-hsc/",
         "pdf": "pdfs/imperialism - ref09.pdf",
         "resumo": "Tratado teórico clássico que analisa a transição do capitalismo de livre concorrência para o capitalismo monopolista, definindo como traços essenciais a fusão do capital bancário com o industrial (capital financeiro), a preponderância da exportação de capitais sobre a de mercadorias e a partilha econômica do mundo.",
         "autor_info": "Líder político e teórico marxista russo. Sua relevância na monografia é fornecer a genealogia conceitual que permite demonstrar que o Imperialismo Fiscal contemporâneo é o desdobramento sofisticado da dominação pelo capital financeiro internacional."
     },
     "ref-10": {
-        "author": "LUXEMBURGO, Rosa.",
-        "title": "A Acumulação do Capital. (Edição referencial clássica).",
+        "author": "LUXEMBURG, Rosa.",
+        "title": "Die Akkumulation des Kapitals: ein Beitrag zur ökonomischen Erklärung des Imperialismus. Berlin: Buchhandlung Vorwärts Paul Singer, 1913.",
         "link": "https://www.marxists.org/archive/luxemburg/1913/accumulation-capital/",
         "pdf": "pdfs/accumulation - ref10.pdf",
         "resumo": "Obra basilar da economia política que demonstra que a acumulação capitalista nos países centrais não se sustenta de forma isolada, necessitando de uma relação parasitária contínua com formações econômicas não-capitalistas e com a periferia para realizar o valor excedente e extrair recursos materiais.",
         "autor_info": "Rosa Luxemburgo (1871–1919) foi uma das economistas e filósofas revolucionárias mais influentes do século XX. Sua contribuição ancora a premissa de que a extração de riquezas da periferia pelo Centro não é acidental, mas condição vital de sobrevivência do sistema hegemônico."
     },
     "ref-11": {
-        "author": "NAÇÕES UNIDAS (ONU).",
-        "title": "Resolução A/RES/78/230. Promotion of inclusive and effective international tax cooperation at the United Nations. Assembleia Geral, 22 de Dezembro de 2023.",
+        "author": "ORGANIZAÇÃO DAS NAÇÕES UNIDAS (ONU).",
+        "title": "Assembleia Geral. Resolução A/RES/78/230: Promotion of inclusive and effective international tax cooperation at the United Nations. New York: ONU, 22 dez. 2023.",
         "link": "https://digitallibrary.un.org/record/4032838?v=pdf",
         "pdf": "pdfs/A_RES_78_230-EN - ref11.pdf",
         "resumo": "Documento diplomático e jurídico histórico aprovado pela Assembleia Geral da ONU, estabelecendo formalmente a criação de uma Convenção-Quadro das Nações Unidas sobre Cooperação Tributária Internacional sob a regra democrática de 'um país, um voto', desafiando o monopólio centenário da OCDE.",
         "autor_info": "Aprovação histórica liderada pelo Grupo Africano e pelo G77 + China nas Nações Unidas. É a prova documental máxima do Capítulo 5 sobre a resistência soberana da periferia contra a hegemonia da OCDE."
     },
     "ref-12": {
-        "author": "OCDE (Organização para a Cooperação e Desenvolvimento Econômico).",
+        "author": "ORGANIZAÇÃO PARA A COOPERAÇÃO E DESENVOLVIMENTO ECONÔMICO (OCDE).",
         "title": "50th Anniversary Challenges in Designing Competitive Tax Systems. Paris: OECD Publishing, 2011.",
         "link": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2011/11/what-is-a-competitive-tax-system_g17a2044/5kg3h0vmd4kj-en.pdf",
         "pdf": "pdfs/5kg3h0vmd4kj-en - ref12.pdf",
@@ -96,15 +96,15 @@ const referencesData = {
         "autor_info": "Organização internacional intergovernamental sediada em Paris, apelidada de 'clube dos países ricos'. Sua presença na monografia funciona como prova confessional de que o Centro ativamente induziu a corrida para o fundo sob o manto técnico da eficiência."
     },
     "ref-13": {
-        "author": "OCDE.",
-        "title": "Constructing the Global Revenue Statistics Database, Technical Paper. Paris: OECD Publishing, Junho de 2018.",
+        "author": "ORGANIZAÇÃO PARA A COOPERAÇÃO E DESENVOLVIMENTO ECONÔMICO (OCDE).",
+        "title": "Constructing the Global Revenue Statistics Database: Technical Paper. Paris: OECD Publishing, jun. 2018.",
         "link": "https://www.oecd.org/content/dam/oecd/en/topics/policy-sub-issues/global-tax-revenues/constructing-the-global-revenue-statistics-database.pdf",
         "pdf": "pdfs/constructing-the-global-revenue-statistics-database - ref13.pdf",
         "resumo": "Manual metodológico que padroniza os critérios internacionais para classificação, consolidação e comparação de receitas públicas entre países desenvolvidos e em desenvolvimento, estabelecendo rigor e critérios de auditabilidade para séries temporais de arrecadação.",
         "autor_info": "Divisão de Estatísticas Tributárias e Análise Econômica da OCDE. Fornece a blindagem metodológica para os cálculos e comparações de perda de arrecadação apresentados no Capítulo 4 da monografia."
     },
     "ref-14": {
-        "author": "OCDE.",
+        "author": "ORGANIZAÇÃO PARA A COOPERAÇÃO E DESENVOLVIMENTO ECONÔMICO (OCDE).",
         "title": "Tax Challenges Arising from the Digitalisation of the Economy – Global Anti-Base Erosion (GloBE) Model Rules (Pillar Two). Paris: OECD Publishing, 2021.",
         "link": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2021/12/tax-challenges-arising-from-digitalisation-of-the-economy-global-anti-base-erosion-model-rules-pillar-two_eed81a23/782bac33-en.pdf",
         "pdf": "pdfs/782bac33-en - ref14.pdf",
@@ -112,8 +112,8 @@ const referencesData = {
         "autor_info": "Publicação do Inclusive Framework OCDE/G20. Serve na monografia para demonstrar a 'falsa reforma' e a mutação adaptativa da hegemonia do Centro para esvaziar as tentativas reais de taxação internacional."
     },
     "ref-15": {
-        "author": "OCDE.",
-        "title": "Tax Policy Studies, The Distributional Effects of Consumption Taxes in OECD Countries. Nº 22. Paris: OECD Publishing, 2014.",
+        "author": "ORGANIZAÇÃO PARA A COOPERAÇÃO E DESENVOLVIMENTO ECONÔMICO (OCDE).",
+        "title": "The Distributional Effects of Consumption Taxes in OECD Countries. Paris: OECD Publishing, 2014. (OECD Tax Policy Studies, n. 22).",
         "link": "https://doi.org/10.1787/9789264224520-en",
         "pdf": "pdfs/9789264224520-en - ref15.pdf",
         "resumo": "Estudo analítico e econométrico que comprova que a tributação sobre o consumo (impostos indiretos como IVA/ICMS) possui efeito fortemente regressivo em relação à renda disponível, onerando desproporcionalmente as famílias mais pobres em comparação aos estratos afluentes.",
@@ -121,7 +121,7 @@ const referencesData = {
     },
     "ref-16": {
         "author": "OKANGA, Okanga Ogbu; BROOKS, Kim.",
-        "title": "Allocative Justice as a Constraint on Fiscal Imperialism in International Tax. Osgoode Hall Law Journal, 2025.",
+        "title": "Allocative Justice as a Constraint on Fiscal Imperialism in International Tax. Osgoode Hall Law Journal, v. 61, n. 3, p. 859-913, 2025. DOI: 10.60082/2817-5069.4069.",
         "link": "https://digitalcommons.osgoode.yorku.ca/ohlj/",
         "pdf": "pdfs/Allocative Justice as a Constraint on Fiscal Imperialism in Inter - ref16.pdf",
         "resumo": "Artigo de alto impacto que consagra e valida o conceito de 'Imperialismo Fiscal' no direito tributário internacional. Diferencia 'justiça redistributiva' (caridade ou ajuda externa) de 'justiça alocativa' (o direito soberano inegociável da periferia de tributar a riqueza onde ela é materialmente gerada).",
@@ -129,22 +129,22 @@ const referencesData = {
     },
     "ref-17": {
         "author": "ORTIZ-OSPINA, Esteban; ROSER, Max.",
-        "title": "Public Spending. Our World in Data, 2016 (com atualizações).",
-        "link": "https://ourworldindata.org/public-spending",
+        "title": "Public Spending. Our World in Data, 2016. Disponível em: https://ourworldindata.org/government-spending. Acesso em: 29 nov. 2026.",
+        "link": "https://ourworldindata.org/government-spending",
         "pdf": "pdfs/ORTIZ-OSPINA & ROSER (2016) - Public Spending (Our World in Data) - ref17.pdf",
         "resumo": "Compilação de séries temporais históricas globais sobre os níveis de gastos públicos em educação, saúde e infraestrutura ao longo dos séculos XIX, XX e XXI, evidenciando a profunda correlação entre a capacidade de arrecadação fiscal e os índices de bem-estar social.",
         "autor_info": "Pesquisadores da Oxford Martin School na Universidade de Oxford e fundadores do Our World in Data. Fornece os benchmarks estatísticos para comparar a carência de investimentos básicos na periferia versus o Centro."
     },
     "ref-18": {
         "author": "OXFAM.",
-        "title": "Takers Not Makers: The unjust poverty and unearned wealth of colonial inheritance. Oxfam International, Jan. 2025.",
+        "title": "Takers Not Makers: The unjust poverty and unearned wealth of colonialism. Oxford: Oxfam International, jan. 2025. DOI: 10.21201/2024.000050.",
         "link": "https://www.oxfam.org/en/research/takers-not-makers",
         "pdf": "pdfs/English - Davos Full Report 2025 - ref18.pdf",
         "resumo": "Relatório lançado no Fórum de Davos estabelecendo a conexão empírica direta entre a desigualdade contemporânea e a herança do colonialismo histórico, demonstrando como o sistema tributário internacional opera como instrumento de extração contínua de recursos do Sul Global.",
         "autor_info": "Confederação internacional independente de combate à pobreza e à desigualdade extrema com presença em mais de 90 países. Dá sustentação social e fática ao argumento de que o imperialismo fiscal preserva os canais coloniais de extração de valor."
     },
     "ref-19": {
-        "author": "PETER, K. S.; BUTTRICK, S.; DUNCAN, D.",
+        "author": "PETER, Klara Sabirianova; BUTTRICK, Steve; DUNCAN, Denvil.",
         "title": "Global Reform of Personal Income Taxation, 1981-2005: Evidence from 189 Countries. National Tax Journal, v. 63, n. 3, p. 447-478, 2010.",
         "link": "https://www.journals.uchicago.edu/doi/10.17310/ntj.2010.3.03",
         "pdf": "pdfs/PETER_BUTTRICK_DUNCAN_2010 - ref19.pdf",
@@ -153,7 +153,7 @@ const referencesData = {
     },
     "ref-20": {
         "author": "PIKETTY, Thomas.",
-        "title": "Capital e Ideologia. Rio de Janeiro: Intrínseca, 2020.",
+        "title": "Capital e Ideologia. Tradução de Dorothée de Bruchard e Maria de Fátima Oliva do Coutto. Rio de Janeiro: Intrínseca, 2020.",
         "link": "https://horizon.documentation.ird.fr/exl-doc/pleins_textes/2021-03/010081290.pdf",
         "pdf": "pdfs/PIKETTY (2020) - Capital and Ideology (Extracts) - ref20.pdf",
         "resumo": "Investiga a história dos regimes de desigualdade através dos séculos, demonstrando que a concentração de riqueza e as assimetrias tributárias não decorrem de leis econômicas naturais ou de mérito, mas de construções ideológicas e políticas criadas pelas elites dominantes para legitimar a extração de recursos.",
@@ -169,14 +169,14 @@ const referencesData = {
     },
     "ref-22": {
         "author": "TAX JUSTICE NETWORK (TJN).",
-        "title": "The State of Tax Justice 2024. Tax Justice Network, Nov. 2024.",
+        "title": "The State of Tax Justice 2024. [S. l.]: Tax Justice Network, nov. 2024.",
         "link": "https://taxjustice.net/reports/the-state-of-tax-justice-2024/",
         "pdf": "pdfs/State-of-Tax-Justice-2024-Portuguese-Tax-Justice-Network - ref22.pdf",
         "resumo": "Relatório global de referência que calcula a perda anual de US$ 492 bilhões para as finanças públicas mundiais em decorrência do abuso tributário corporativo e da sonegação individual offshore, identificando os países ricos da OCDE como responsáveis diretos por quase 80% dessa facilitação.",
         "autor_info": "Rede independente internacional de pesquisadores e analistas fiscais, pioneira mundial no cálculo da elisão internacional e do Índice de Sigilo Financeiro. É a principal fonte de dados quantitativos macroeconômicos de toda a monografia."
     },
     "ref-23": {
-        "author": "UNCTAD (Conferência das Nações Unidas sobre Comércio e Desenvolvimento).",
+        "author": "CONFERÊNCIA DAS NAÇÕES UNIDAS SOBRE COMÉRCIO E DESENVOLVIMENTO (UNCTAD).",
         "title": "World Investment Report 2015: Reforming International Investment Governance. Genebra: Nações Unidas, 2015.",
         "link": "https://unctad.org/system/files/official-document/wir2015_en.pdf",
         "pdf": "pdfs/wir2015_en - ref23.pdf",
@@ -184,8 +184,8 @@ const referencesData = {
         "autor_info": "Órgão permanente da Assembleia Geral da ONU para comércio e desenvolvimento internacional. Fornece o respaldo institucional multilateral para denunciar as brechas corporativas e o imperialismo dos tratados bilaterais de investimento."
     },
     "ref-24": {
-        "author": "YU, B.; MAGALHAES, E.; BENIN, S.",
-        "title": "A Database User Manual for SPEED, Statistics on Public Expenditures for Economic Development. Washington, D.C.: IFPRI, 2015.",
+        "author": "YU, Bingxin; MAGALHAES, Eduardo; BENIN, Samuel.",
+        "title": "A Database User Manual for Statistics on Public Expenditures for Economic Development (SPEED). Washington, D.C.: IFPRI, 2015.",
         "link": "https://ebrary.ifpri.org/utils/getfile/collection/p15738coll2/id/129759/filename/129970.pdf",
         "pdf": "pdfs/YU_MAGALHAES_BENIN_2015 - ref24.pdf",
         "resumo": "Manual metodológico da base SPEED que define objetivamente os gastos públicos direcionados ao desenvolvimento socioeconômico (Saúde, Educação, Infraestrutura, Agricultura e Seguridade), servindo de métrica para converter as perdas de elisão fiscal em custo social concreto.",
@@ -193,7 +193,7 @@ const referencesData = {
     },
     "ref-25": {
         "author": "ZHANG, Alex.",
-        "title": "The Origins of U.S. Territorial Taxation and the Insular Cases. The Yale Law Journal, v. 134, 2025.",
+        "title": "The Origins of U.S. Territorial Taxation and the Insular Cases. The Yale Law Journal Forum, v. 134, p. 556-596, 10 fev. 2025.",
         "link": "https://www.yalelawjournal.org/forum/the-origins-of-us-territorial-taxation-and-the-insular-cases",
         "pdf": "pdfs/ZhangYLJForumEssay_id98771d - ref25.pdf",
         "resumo": "Pesquisa jurídica genealógica demonstrando como o modelo tributário territorial dos Estados Unidos foi explicitamente concebido no início do século XX (nos Casos Insulares da Suprema Corte) para permitir a extração econômica e a subordinação de colônias e territórios ultramarinos sob a égide imperial.",
@@ -208,15 +208,15 @@ const referencesData = {
         "autor_info": "Alan J. Auerbach é professor de Economia e Direito em UC Berkeley e ex-vice-presidente da American Economic Association; Kevin Hassett foi presidente do Conselho de Assessores Econômicos da Casa Branca. Dá sustentação teórica e metodológica rigorosa sobre tributação de capital aos Mecanismos do Apêndice A."
     },
     "ref-27": {
-        "author": "DAMGAARD, J.; ELKJAER, T.; JOHANNESEN, N.",
-        "title": "What Is Real and What Is Not in Global FDI? International Monetary Fund (IMF Working Paper WP/19/187) / Journal of International Money and Finance, 2019/2024.",
+        "author": "DAMGAARD, Jannick; ELKJAER, Thomas; JOHANNESEN, Niels.",
+        "title": "What Is Real and What Is Not in the Global FDI Network? Washington, D.C.: International Monetary Fund, 2019. (IMF Working Paper, n. 19/274). Disponível em: https://www.imf.org/en/publications/wp/issues/2019/12/11/what-is-real-and-what-is-not-in-the-global-fdi-network. Acesso em: 29 nov. 2026.",
         "link": "https://nielsjohannesen.net/wp-content/uploads/DEJ2024-JIMF-phantom-fdi.pdf",
         "pdf": "pdfs/DAMGAARD, ELKJAER & JOHANNESEN (2019) - What Is Real and What Is Not in Global FDI.pdf",
         "resumo": "Estudo primário do Fundo Monetário Internacional (FMI) que revelou que quase 40% do Investimento Estrangeiro Direto (IED) global é 'fantasma' (Phantom FDI) – fluxos financeiros que passam por caixas de correio e empresas de fachada em paraísos fiscais sem qualquer substância econômica ou produtiva.",
         "autor_info": "Jannick Damgaard e Thomas Elkjaer são economistas seniores do FMI; Niels Johannesen é professor na Universidade de Copenhague e diretor do Centro de Riqueza Global de Oxford. É a autoridade máxima mundial que ancora tecnicamente o Mecanismo 17 (IED Fantasma)."
     },
     "ref-28": {
-        "author": "GENSCHEL, P.; SCHWARZ, P.",
+        "author": "GENSCHEL, Philipp; SCHWARZ, Peter.",
         "title": "Tax competition: a literature review. Socio-Economic Review, v. 9, n. 2, p. 339–370, 2011.",
         "link": "https://doi.org/10.1093/ser/mwr004",
         "pdf": "pdfs/GENSCHEL & SCHWARZ (2011) - Tax Competition - A Literature Review.pdf",
@@ -224,8 +224,8 @@ const referencesData = {
         "autor_info": "Philipp Genschel é professor de Ciência Política no European University Institute (EUI, Florença); Peter Schwarz é pesquisador na Universidade de Bremen. Proporciona sustentação teórica indispensável para o bloco da 'Guerra Fiscal' e para os Mecanismos 19, 20 e 21."
     },
     "ref-29": {
-        "author": "OCDE (Organização para a Cooperação e Desenvolvimento Econômico).",
-        "title": "Measuring and Monitoring BEPS, Action 11 - 2015 Final Report. OECD/G20 Base Erosion and Profit Shifting Project. Paris: OECD Publishing, 2015.",
+        "author": "ORGANIZAÇÃO PARA A COOPERAÇÃO E DESENVOLVIMENTO ECONÔMICO (OCDE).",
+        "title": "Measuring and Monitoring BEPS, Action 11 – 2015 Final Report. Paris: OECD Publishing, 2015. (OECD/G20 Base Erosion and Profit Shifting Project). Disponível em: https://doi.org/10.1787/9789264241343-en. Acesso em: 29 nov. 2026.",
         "link": "https://doi.org/10.1787/9789264241343-en",
         "pdf": "pdfs/OCDE (2015) - Measuring and Monitoring BEPS, Action 11 - 2015 Final Report.pdf",
         "resumo": "Relatório final da Ação 11 do projeto BEPS que estimou perdas anuais globais entre US$ 100 e 240 bilhões (4% a 10% da arrecadação de imposto de renda corporativo mundial) decorrentes de manipulação de preços de transferência e elisão, instituindo o painel oficial de 6 indicadores de monitoramento.",
@@ -241,11 +241,51 @@ const referencesData = {
     },
     "ref-31": {
         "author": "ZUCMAN, Gabriel.",
-        "title": "A Riqueza Oculta das Nações: A praga dos paraísos fiscais. São Paulo: Editora Contracorrente, 2016 / The Hidden Wealth of Nations, University of Chicago Press, 2015.",
+        "title": "A Riqueza Oculta das Nações: A praga dos paraísos fiscais. São Paulo: Contracorrente, 2016.",
         "link": "http://gabriel-zucman.eu/hidden-wealth/",
         "pdf": "pdfs/ZUCMAN (2016) - A Riqueza Oculta das Nacoes (The Hidden Wealth of Nations).pdf",
         "resumo": "Quantifica que cerca de 8% da riqueza financeira global das famílias (mais de US$ 7,6 trilhões) está oculta em centros offshore, analisa as manobras contábeis de desvio de lucros corporativos e propõe a instituição de um cadastro financeiro global transparente e sanções a jurisdições opacas.",
         "autor_info": "Gabriel Zucman é professor de Economia na Universidade de Paris e em UC Berkeley, diretor do EU Tax Observatory e colaborador próximo de Thomas Piketty. É a principal autoridade empírica global citada nos Mecanismos 4 e 13 para fundamentar o desvio de lucros e a sonegação offshore."
+    },
+    "ref-32": {
+        "author": "CRIVELLI, Ernesto; DE MOOIJ, Ruud; KEEN, Michael.",
+        "title": "Base Erosion, Profit Shifting and Developing Countries. FinanzArchiv: Public Finance Analysis, Tübingen, v. 72, n. 3, p. 268-301, set. 2016. DOI: 10.1628/001522116X14646834385460.",
+        "link": "https://doi.org/10.1628/001522116X14646834385460",
+        "pdf": "web-only",
+        "resumo": "Estudo econométrico conduzido por pesquisadores do FMI que quantifica os impactos fiscais de curto e longo prazo da erosão da base tributária e da transferência de lucros (BEPS), evidenciando que as perdas indiretas provocadas pela competição tributária internacional atingem de forma muito mais severa os países em desenvolvimento (podendo multiplicar os prejuízos diretos).",
+        "autor_info": "Economistas seniores do Departamento de Assuntos Fiscais do Fundo Monetário Internacional (FMI). Sua pesquisa fornece a fundamentação empírica de referência para demonstrar o efeito multiplicador das perdas indiretas sobre a periferia."
+    },
+    "ref-33": {
+        "author": "GARCIA-BERNARDO, Javier; JANSKÝ, Petr; ZUCMAN, Gabriel.",
+        "title": "Did the Tax Cuts and Jobs Act Reduce Profit Shifting by US Multinational Companies? Cambridge, MA: National Bureau of Economic Research, 2022. (NBER Working Paper, n. 30086). Disponível em: https://www.nber.org/papers/w30086. Acesso em: 29 nov. 2026.",
+        "link": "https://www.nber.org/papers/w30086",
+        "pdf": "web-only",
+        "resumo": "Investiga empiricamente o comportamento das multinacionais norte-americanas após a reforma tributária de 2017 (TCJA) utilizando microdados de relatórios País por País (CbCR), estabelecendo correções metodológicas rigorosas contra a dupla contagem de dividendos intragrupo nas bases da OCDE.",
+        "autor_info": "Pesquisadores de referência mundial em tributação internacional e paraísos fiscais (Universidade de Utrecht, Universidade Carolina de Praga e UC Berkeley/PSE). Fundamentam a correção conservadora aplicada na metodologia da Tax Justice Network (2024)."
+    },
+    "ref-34": {
+        "author": "INTERNATIONAL CONSORTIUM OF INVESTIGATIVE JOURNALISTS (ICIJ).",
+        "title": "Pandora Papers: An Unprecedented Leak Exposes the Inner Workings of a Shadow Economy. Washington, D.C.: ICIJ, 2021. Disponível em: https://www.icij.org/investigations/pandora-papers/. Acesso em: 29 nov. 2026.",
+        "link": "https://www.icij.org/investigations/pandora-papers/",
+        "pdf": "web-only",
+        "resumo": "Investigação jornalística global baseada no vazamento de 11,9 milhões de documentos confidenciais de 14 prestadores de serviços offshore, revelando a migração da opacidade patrimonial para estruturas fiduciárias (trusts) sediadas no interior de economias centrais, como Dakota do Sul, Nevada e Delaware nos Estados Unidos.",
+        "autor_info": "Consórcio Internacional de Jornalistas Investigativos (ICIJ). Evidência documental central para demonstrar a mutação pós-transparência dos paraísos fiscais em direção aos trusts norte-americanos."
+    },
+    "ref-35": {
+        "author": "INTERNATIONAL CONSORTIUM OF INVESTIGATIVE JOURNALISTS (ICIJ).",
+        "title": "Cyprus Confidential. Washington, D.C.: ICIJ, 2023. Disponível em: https://www.icij.org/investigations/cyprus-confidential/. Acesso em: 29 nov. 2026.",
+        "link": "https://www.icij.org/investigations/cyprus-confidential/",
+        "pdf": "pdfs/ICIJ (2016-2024) - Panama Papers e Cyprus Confidential (Investigacoes Oficiais) - ref06.pdf",
+        "resumo": "Dossiê investigativo baseado em 3,6 milhões de arquivos vazados que expôs o papel de Chipre e de firmas de consultoria e contabilidade globais como entreposto financeiro no interior da União Europeia para a ocultação de riqueza e o contorno de normas fiscais e sanções.",
+        "autor_info": "Consórcio Internacional de Jornalistas Investigativos (ICIJ). Demonstra empiricamente o papel de jurisdições europeias e intermediários profissionais na manutenção da arquitetura da opacidade."
+    },
+    "ref-36": {
+        "author": "INTERNATIONAL CONSORTIUM OF INVESTIGATIVE JOURNALISTS (ICIJ).",
+        "title": "Inside the IRS. Washington, D.C.: ICIJ, 2024. Disponível em: https://www.icij.org/tags/irs/. Acesso em: 29 nov. 2026.",
+        "link": "https://www.icij.org/tags/irs/",
+        "pdf": "pdfs/ICIJ (2016-2024) - Panama Papers e Cyprus Confidential (Investigacoes Oficiais) - ref06.pdf",
+        "resumo": "Série investigativa que examina os desafios estruturais da administração tributária frente às grandes fortunas e corporações, revelando a assimetria entre o subfinanciamento de auditorias no topo da pirâmide e a rigidez fiscal sobre os rendimentos do trabalho.",
+        "autor_info": "Consórcio Internacional de Jornalistas Investigativos (ICIJ). Complementa o acervo empírico sobre a captura institucional e a fragilização da fiscalização tributária contemporânea."
     }
 };
 
@@ -276,6 +316,16 @@ const siglasData = [
     "aplicacao": "Plano de ação lançado em 2013 pela OCDE/G20 com 15 ações para conter a elisão fiscal de empresas multinacionais.",
     "aliases": [
       "BEPS"
+    ]
+  },
+  {
+    "id": "BIS",
+    "sigla": "BIS",
+    "termo": "Bank for International Settlements (Banco de Compensações Internacionais)",
+    "eixo": "Estatísticas e Monitoramento",
+    "aplicacao": "Instituição financeira internacional cujas Estatísticas Bancárias Locais são utilizadas pela Tax Justice Network (junto ao CRS da OCDE) para rastrear depósitos anormais em paraísos fiscais e estimar a evasão offshore de pessoas físicas.",
+    "aliases": [
+      "BIS"
     ]
   },
   {
@@ -2428,12 +2478,13 @@ function renderSiglasBoxHtml(matchedSiglas) {
 function getCommentsForPara(paraId) {
     if (!window.siteComments || !paraId) return [];
     const cleanId = String(paraId).trim().toUpperCase();
-    const numOnly = cleanId.replace(/[^0-9]/g, '');
+    const isSimpleP = /^P\d+$/.test(cleanId);
+    const numOnly = isSimpleP ? cleanId.slice(1) : '';
     return window.siteComments.filter(c => {
         if (!c || !c.comentario || !c.paragrafo) return false;
         const cPara = String(c.paragrafo).trim().toUpperCase();
         if (cPara === cleanId) return true;
-        if (numOnly && cPara.replace(/[^0-9]/g, '') === numOnly) return true;
+        if (isSimpleP && cPara === numOnly) return true;
         return false;
     });
 }
@@ -2976,7 +3027,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
             if (!isRefSectionPara) {
                 window.renderParaNotesInPopover = function(listContainer, paraId) {
-                    const filtered = (window.siteComments || []).filter(c => c.paragrafo === paraId || c.paragrafo === paraId.replace(/^P/, ''));
+                    const filtered = (window.siteComments || []).filter(c => c.paragrafo === paraId || (/^P\d+$/.test(paraId) && c.paragrafo === paraId.replace(/^P/, '')));
                     if (filtered.length === 0) {
                         listContainer.innerHTML = '<p style="font-size:0.8em; color:#888;">Nenhum comentário ainda.</p>';
                         return;
@@ -3097,7 +3148,7 @@ document.addEventListener('DOMContentLoaded', () => {
                                     }
 
                                     // Atualiza também os comentários salvos na visão inicial do popover
-                                    const updatedComments = (window.siteComments || []).filter(c => c.paragrafo === currentParaId || c.paragrafo === currentParaId.replace(/^P/, ''));
+                                    const updatedComments = (window.siteComments || []).filter(c => c.paragrafo === currentParaId || (/^P\d+$/.test(currentParaId) && c.paragrafo === currentParaId.replace(/^P/, '')));
                                     const savedBlock = popover.querySelector('.para-saved-comments-block');
                                     if (updatedComments.length > 0) {
                                         if (!savedBlock) {
