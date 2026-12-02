@@ -251,7 +251,7 @@ const referencesData = {
         "author": "CRIVELLI, Ernesto; DE MOOIJ, Ruud; KEEN, Michael.",
         "title": "Base Erosion, Profit Shifting and Developing Countries. FinanzArchiv: Public Finance Analysis, Tübingen, v. 72, n. 3, p. 268-301, set. 2016. DOI: 10.1628/001522116X14646834385460.",
         "link": "https://doi.org/10.1628/001522116X14646834385460",
-        "pdf": "web-only",
+        "pdf": "pdfs/CRIVELLI, DE MOOIJ & KEEN (2016) - Base Erosion, Profit Shifting and Developing Countries - ref32.pdf",
         "resumo": "Estudo econométrico conduzido por pesquisadores do FMI que quantifica os impactos fiscais de curto e longo prazo da erosão da base tributária e da transferência de lucros (BEPS), evidenciando que as perdas indiretas provocadas pela competição tributária internacional atingem de forma muito mais severa os países em desenvolvimento (podendo multiplicar os prejuízos diretos).",
         "autor_info": "Economistas seniores do Departamento de Assuntos Fiscais do Fundo Monetário Internacional (FMI). Sua pesquisa fornece a fundamentação empírica de referência para demonstrar o efeito multiplicador das perdas indiretas sobre a periferia."
     },
@@ -259,7 +259,7 @@ const referencesData = {
         "author": "GARCIA-BERNARDO, Javier; JANSKÝ, Petr; ZUCMAN, Gabriel.",
         "title": "Did the Tax Cuts and Jobs Act Reduce Profit Shifting by US Multinational Companies? Cambridge, MA: National Bureau of Economic Research, 2022. (NBER Working Paper, n. 30086). Disponível em: https://www.nber.org/papers/w30086. Acesso em: 29 nov. 2026.",
         "link": "https://www.nber.org/papers/w30086",
-        "pdf": "web-only",
+        "pdf": "pdfs/GARCIA-BERNARDO, JANSKY & ZUCMAN (2022) - Did the TCJA Reduce Profit Shifting - ref33.pdf",
         "resumo": "Investiga empiricamente o comportamento das multinacionais norte-americanas após a reforma tributária de 2017 (TCJA) utilizando microdados de relatórios País por País (CbCR), estabelecendo correções metodológicas rigorosas contra a dupla contagem de dividendos intragrupo nas bases da OCDE.",
         "autor_info": "Pesquisadores de referência mundial em tributação internacional e paraísos fiscais (Universidade de Utrecht, Universidade Carolina de Praga e UC Berkeley/PSE). Fundamentam a correção conservadora aplicada na metodologia da Tax Justice Network (2024)."
     },
@@ -267,7 +267,7 @@ const referencesData = {
         "author": "INTERNATIONAL CONSORTIUM OF INVESTIGATIVE JOURNALISTS (ICIJ).",
         "title": "Pandora Papers: An Unprecedented Leak Exposes the Inner Workings of a Shadow Economy. Washington, D.C.: ICIJ, 2021. Disponível em: https://www.icij.org/investigations/pandora-papers/. Acesso em: 29 nov. 2026.",
         "link": "https://www.icij.org/investigations/pandora-papers/",
-        "pdf": "web-only",
+        "pdf": "pdfs/ICIJ (2016-2024) - Panama Papers e Cyprus Confidential (Investigacoes Oficiais) - ref06.pdf",
         "resumo": "Investigação jornalística global baseada no vazamento de 11,9 milhões de documentos confidenciais de 14 prestadores de serviços offshore, revelando a migração da opacidade patrimonial para estruturas fiduciárias (trusts) sediadas no interior de economias centrais, como Dakota do Sul, Nevada e Delaware nos Estados Unidos.",
         "autor_info": "Consórcio Internacional de Jornalistas Investigativos (ICIJ). Evidência documental central para demonstrar a mutação pós-transparência dos paraísos fiscais em direção aos trusts norte-americanos."
     },
