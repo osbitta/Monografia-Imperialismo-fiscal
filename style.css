@@ -2407,8 +2407,8 @@ body.dark-theme .mecanismo-info-detalhe {
 
 .mecanismo-img-preview {
     width: 100%;
-    max-height: 155px;
-    object-fit: cover;
+    max-height: 210px;
+    object-fit: contain;
     border-radius: 4px;
     display: block;
 }
